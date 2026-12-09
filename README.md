@@ -19,3 +19,7 @@ Install dependencies with `pip install -r requirements.txt`, open `predicting_mo
 
 ## Limitations
 This is not a pre-release forecast: vote counts, reviews and gross revenue are post-release features. Imputation before splitting and scaling before cross-validation may cause leakage; a future version should fit preprocessing inside each training fold using a pipeline. Duplicate film records should be checked and grouped when splitting. R² measures explained variance, not the percentage of correct predictions. Original notebook preserved unchanged.
+
+## Project Presentation
+
+[View the full project presentation](project_presentation.pdf)
